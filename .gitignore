@@ -1,0 +1,5 @@
+REPORTE.md
+target/
+.idea/
+.vscode/
+*.log
